@@ -31,8 +31,10 @@
 - A componet always return an jsx
 - if we want  run a component properly we need to export that component
 - 
+# Benefits of Component
+- components are re usable we create them once and we can use them again and again
 - 
+-
 
-- 
 
 

@@ -23,7 +23,16 @@
 - componets are the basic foundations in which we build basic user interfaces of the applications
 - React componets are regular JavaScript functions but their names must start with a capital letter or they won't work
 - 
+# Custom components in react
+- A componet is a basically a function and 
+- first letter of function name in react is always should be in capital letter
 - 
+- JSX
+- A componet always return an jsx
+- if we want  run a component properly we need to export that component
+- 
+- 
+
 - 
 
 

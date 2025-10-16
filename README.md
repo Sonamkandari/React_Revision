@@ -11,5 +11,19 @@
 - 
 # Node modules 
 - which ever packets we installed in the application there source code intalled in the node modules most of the times
+
+# Package.json file
+- it contains normal files like names and dependencies
+- it also contains scripts
+- basically it our projects configuration
+# SRC FOlder
+- source folder contains all the source code
 - 
+# components in react
+- componets are the basic foundations in which we build basic user interfaces of the applications
+- React componets are regular JavaScript functions but their names must start with a capital letter or they won't work
+- 
+- 
+- 
+
 

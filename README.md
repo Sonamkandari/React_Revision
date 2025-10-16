@@ -9,5 +9,7 @@
 - we can use expo .. using that I can convert my React application into a mobile application
 - React Native is also a library which is used to convert a react app into a mobile application
 - 
-
+# Node modules 
+- which ever packets we installed in the application there source code intalled in the node modules most of the times
+- 
 

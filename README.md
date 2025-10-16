@@ -1,4 +1,4 @@
-# React_Revisionhttps://www.youtube.com/watch?v=lb63Ym0woQM&list=PLinedj3B30sBm5wu3ixPRQ0gDqHJUlxQf&index=3&pp=iAQB
+# React_Revision
 - Does we directly use react now days ?
 - No we don't use react aap directly but there are alot of new frameworks are introduced now days 
 - Note we can use react directly but ... if you are making a really production great application, then there are many frameworks like Nextair 

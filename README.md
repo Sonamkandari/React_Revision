@@ -34,7 +34,24 @@
 # Benefits of Component
 - components are re usable we create them once and we can use them again and again
 - 
--
+- Components can render other components but you must never nest their definitions
+- when a child components needs some data from parent pass it by props instead of nesting definitions
+
+- if we will not export an component it will throw an error 
+- it means which ever component we make it is necessary to export that component
+
+- if you creating an component  and returning something  either it should be single line it should came just after the return statement or either you should use parenthesis
 
 
+# Type script with react
+# Why you required type script ?
+
+- whenever you works on teams on a project therefore it is not preferable to work with javascript ..why?
+
+- type script is javaScript with syntax for types
+
+- type script is strongly typed programming language that builds on javaScript, giving you better tooling at any scale
+
+
+// 
 

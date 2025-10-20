@@ -73,4 +73,11 @@
 ---
 ###  Note: CRA (create react app) is dead now and mostly bundlers like vite or parcel are used instead of CRA
 ---
+- ![alt text](image-1.png)
+
+---
+-A bundler is a tool that combines all your individual web development files (like JavaScript modules, CSS, and images) into one or a few optimized files (called "bundles").
+
+![alt text](image.png)
+---
 # props in React

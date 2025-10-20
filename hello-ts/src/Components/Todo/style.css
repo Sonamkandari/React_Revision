@@ -1,0 +1,6 @@
+.todo-container{
+    width:200px;
+    border:2px dashed rgb(161, 81, 214) ;
+    margin: 20px;
+    padding: 20px;
+}

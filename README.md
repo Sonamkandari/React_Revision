@@ -61,12 +61,16 @@
 # what is the difference between npm start and npx
 
 - creating a simple UI  user interface using react with type script
-
+---
 - The statement import React from "react"; is a JavaScript ES6 import statement used to include the React library in a file so that React features like JSX and components can work properly
-
+---
 - we gave class name to a class in type script because in java script when we create multiple class the compiler get confused which class it is ?
 - so for clearing this confusion i type script we gave a class name to a class
 
 
 - code modularity is so simple and useful
 - components are created so that they can be reusable
+---
+###  Note: CRA (create react app) is dead now and mostly bundlers like vite or parcel are used instead of CRA
+---
+# props in React

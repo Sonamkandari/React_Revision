@@ -53,5 +53,10 @@
 - type script is strongly typed programming language that builds on javaScript, giving you better tooling at any scale
 
 
-// 
+# Creating an another project only for type script
+
+- npx create-react-app hello-ts
+- in this application typescript will be already enabled
+
+
 

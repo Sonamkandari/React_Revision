@@ -57,6 +57,7 @@
 
 - npx create-react-app hello-ts
 - in this application typescript will be already enabled
+- 
+# what is the difference between npm start and npx
 
-
-
+- creating a simple UI  user interface using react with type script

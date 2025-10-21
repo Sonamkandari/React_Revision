@@ -5,10 +5,10 @@ const Todo: React.FC=()=>{
     return(
         <div className='todo-container'>
             <ol>
-              <TodoItem/>
-              <TodoItem/>
-              <TodoItem/>
-              <TodoItem/>
+              <TodoItem title='Eat'/>
+              <TodoItem title='Sleep'/>
+              <TodoItem title='Study'/>
+              <TodoItem title='Dance'/>
             </ol>
         </div>
     )

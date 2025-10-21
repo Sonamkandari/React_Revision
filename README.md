@@ -81,3 +81,37 @@
 ![alt text](image.png)
 ---
 # props in React
+- let first discuss what is code hardcode?
+- ChatGPT said:
+
+Hard coding is embedding fixed data directly in a program’s source code, requiring code changes and recompilation to update the data.
+---
+- Hard coding refers to the practice of embedding fixed data directly into the source code of a program, rather than retrieving it from external sources like configuration files or databases. This means that any changes to the data require modifying the source code and recompiling the program.
+---
+-- React components use props to communicate with each other . Every parent component can pass some information to its child components by giving them props. props might remind you of HTML attributes, but you can pass any javascript value through them, including objects, arrays, and functions
+
+---
+- when data is sent from a parent component to a child component, it's done using props
+---
+## why React needs unique identification?7
+
+
+## Destructuring :
+
+
+## Interactivity
+- In React, Hooks allow you to insert logic and interactivity into functional components. They let you “hook into” React’s state, lifecycle, and context features without writing a class.
+
+## What Hooks Are
+
+- Hooks are special functions (like useState, useEffect, useContext, etc.) that let you:
+Manage state
+Handle side effects
+Access context
+Reuse logic between components
+
+
+## what are states ?
+- “If you want your React components to update automatically in response to changes, you need to use state in React.”
+
+- This means: Whenever you want to see any changes reflected in your React UI—for example, when a variable updates, user input changes, or you need to interactively display updated content—you should use state. State is what allows React to react to changes and re-render your UI as needed-

@@ -1,8 +1,16 @@
 import React from "react";
 import "./style.css";
-const TodoItem:React.FC=()=>{
+import { title } from "process";
+
+//creating an interface
+interface TodoItemProps{
+    title:string;
+}
+//  we will tell this
+const TodoItem:React.FC<TodoItemProps>=(props)=>{
     return(
-        <li>Code</li>
+        // here we requires a dynamic variable
+        <li>{props.title}</li>
     )
 };
 

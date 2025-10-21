@@ -18,6 +18,10 @@ const App:React.FC=()=>{
         <Todo/>
         <Todo/>
         <Counter/>
+        <Counter/>
+        <Counter/>
+        <Counter/>
+        <Counter/>
        
     </div>
 

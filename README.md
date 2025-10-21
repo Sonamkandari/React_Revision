@@ -110,8 +110,23 @@ Handle side effects
 Access context
 Reuse logic between components
 
+- use state is a hook in react
+
 
 ## what are states ?
 - “If you want your React components to update automatically in response to changes, you need to use state in React.”
 
 - This means: Whenever you want to see any changes reflected in your React UI—for example, when a variable updates, user input changes, or you need to interactively display updated content—you should use state. State is what allows React to react to changes and re-render your UI as needed-
+
+- Every component in react has its own state
+![alt text](image-2.png)
+
+
+## use Effect hook
+- **Initialization:** When a component is initialized, useEffect does not run yet.
+
+- **Mounting:** useEffect runs after the component is mounted (rendered to the screen for the first time). This is similar to componentDidMount in class components.
+
+-**Updating:** Whenever state or props change and cause a re-render, useEffect runs again by default (unless you provide dependencies), similar to componentDidUpdate.
+
+-**Unmounting:** useEffect supports a cleanup function that runs before the component unmounts, analogous to componentWillUnmount. This is useful for cleaning timers, subscriptions, or other side effects.

@@ -5,10 +5,10 @@
 - if you want work with remix and node.js then you should have knowledge of React
 - you can also use expo
 - DOM - document object model
-- 
+  
 - we can use expo .. using that I can convert my React application into a mobile application
 - React Native is also a library which is used to convert a react app into a mobile application
-- 
+  
 # Node modules 
 - which ever packets we installed in the application there source code intalled in the node modules most of the times
 
@@ -22,18 +22,18 @@
 # components in react
 - componets are the basic foundations in which we build basic user interfaces of the applications
 - React componets are regular JavaScript functions but their names must start with a capital letter or they won't work
-- 
+  
 # Custom components in react
 - A componet is a basically a function and 
 - first letter of function name in react is always should be in capital letter
-- 
+ 
 - JSX
 - A componet always return an jsx
 - if we want  run a component properly we need to export that component
 - 
 # Benefits of Component
 - components are re usable we create them once and we can use them again and again
-- 
+  
 - Components can render other components but you must never nest their definitions
 - when a child components needs some data from parent pass it by props instead of nesting definitions
 
@@ -57,7 +57,7 @@
 
 - npx create-react-app hello-ts
 - in this application typescript will be already enabled
-- 
+  
 # what is the difference between npm start and npx
 
 - creating a simple UI  user interface using react with type script

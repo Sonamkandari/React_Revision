@@ -130,3 +130,7 @@ Reuse logic between components
 -**Updating:** Whenever state or props change and cause a re-render, useEffect runs again by default (unless you provide dependencies), similar to componentDidUpdate.
 
 -**Unmounting:** useEffect supports a cleanup function that runs before the component unmounts, analogous to componentWillUnmount. This is useful for cleaning timers, subscriptions, or other side effects.
+
+--- 
+- useEffect is  also a hook and takes call back functions and second argument of this is a dependency array or dependency List
+- 
